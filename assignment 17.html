@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      font-size: 18px;
+      margin: 22px 12px;
+    }
+
+    h1 {
+      font-size: 38px;
+      margin-bottom: 28px;
+    }
+
+    fieldset {
+      margin-bottom: 25px;
+      padding: 16px 24px;
+    }
+
+    legend {
+      font-weight: bold;
+    }
+
+    .row {
+      display: flex;
+      gap: 16px;
+      margin: 10px 0;
+    }
+
+    .group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 500px;
+    }
+
+    input {
+      font-size: 16px;
+      padding: 3px 5px;
+    }
+
+    .wide { width: 290px; }
+    .medium { width: 200px; }
+    .short { width: 150px; }
+
+    .note {
+      font-size: 16px;
+    }
+
+    .terms {
+      margin: 42px 0 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Student Registration Form</h1>
+  <p>Please complete all required fields in the form below.</p>
+
+  <form>
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <div class="row">
+        <div class="group">
+          <label for="name">Full Name:</label>
+          <input class="wide" type="text" id="name"
+                 placeholder="Enter your full name" required>
+          <span class="note">(required)</span>
+        </div>
+
+        <div class="group">
+          <label for="dob">Date of Birth:</label>
+          <input class="short" type="text" id="dob"
+                 placeholder="dd-mm-yyyy" required>
+          <span class="note">(required)</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="group">
+          <label for="roll">Roll Number:</label>
+          <input class="medium" type="text" id="roll"
+                 placeholder="e.g. CS001" required>
+          <span class="note">(required)</span>
+        </div>
+
+        <div class="group">
+          <label for="phone">Phone Number:</label>
+          <input class="short" type="tel" id="phone"
+                 placeholder="10-digit phone number"
+                 pattern="[0-9]{10}" required>
+          <span class="note">(required)</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="group">
+          <label for="email">Email Address:</label>
+          <input class="wide" type="email" id="email"
+                 placeholder="example@domain.com" required>
+          <span class="note">(required)</span>
+        </div>
+
+        <div class="group">
+          <label for="gender">Gender:</label>
+          <input class="medium" type="text" id="gender"
+                 placeholder="Male / Female / Other" required>
+          <span class="note">(required)</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Address Information</legend>
+
+      <div class="row">
+        <label for="address1">Address Line 1:</label>
+        <input class="wide" type="text" id="address1"
+               placeholder="House/Flat no. , Street" required>
+        <span class="note">(required)</span>
+      </div>
+
+      <div class="row">
+        <label for="address2">Address Line 2:</label>
+        <input class="wide" type="text" id="address2"
+               placeholder="Area / Locality">
+        <span class="note">(optional)</span>
+      </div>
+
+      <div class="row">
+        <div class="group">
+          <label for="city">City:</label>
+          <input class="short" type="text" id="city"
+                 placeholder="City name" required>
+          <span class="note">(required)</span>
+        </div>
+
+        <div class="group">
+          <label for="state">State:</label>
+          <input class="short" type="text" id="state"
+                 placeholder="State name" required>
+          <span class="note">(required)</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <label for="pin">PIN Code:</label>
+        <input class="short" type="text" id="pin"
+               placeholder="6-digit PIN" pattern="[0-9]{6}" required>
+        <span class="note">(required)</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Additional Information</legend>
+
+      <div class="row">
+        <div class="group">
+          <label for="course">Course:</label>
+          <input class="medium" type="text" id="course"
+                 placeholder="B.Tech / B.Pharm / MCA / Others" required>
+          <span class="note">(required)</span>
+        </div>
+
+        <div class="group">
+          <label for="department">Department:</label>
+          <input class="medium" type="text" id="department"
+                 placeholder="CSE / ECE / ME / Others" required>
+          <span class="note">(required)</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="group">
+          <label for="password">Password:</label>
+          <input class="short" type="password" id="password"
+                 placeholder="Min 8 characters" minlength="8" required>
+          <span class="note">(required, type="password")</span>
+        </div>
+
+        <div class="group">
+          <label for="hobbies">Hobbies:</label>
+          <input class="medium" type="text" id="hobbies"
+                 placeholder="e.g. Reading, Music, Sports" maxlength="50">
+          <span class="note">(optional, maxlength="50")</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="terms">
+      <input type="checkbox" id="terms" required>
+      <label for="terms">I agree to the terms and conditions. (required)</label>
+    </div>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
